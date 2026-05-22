@@ -1,0 +1,56 @@
+# baseURL = 'https://example.org/'
+# locale = 'en-us'
+# title = 'My New Hugo Project'
+
+
+baseURL = 'https://yourusername.github.io/'
+languageCode = 'en-us'
+theme = 'terminal'
+
+# Sets how many projects show up per page before adding "Next Page" pagination
+pagination.pagerSize = 5
+
+# Required by the Terminal theme for custom code syntax highlighting
+[markup.highlight]
+  noClasses = false
+
+[params]
+  # This tells the theme which folder to look in for your primary portfolio work.
+  # Setting it to "projects" means your files go into content/projects/
+  contentTypeName = "projects"
+
+  # Aesthetic options: "orange" (default), "blue", "green", "pink", "red"
+  # Green gives that classic matrix/oscilloscope vibe; blue looks like an old BIOS.
+  themeColor = "green"
+
+  # Layout constraints
+  fullWidthTheme = false
+  centerTheme = true
+
+  # If you add an image called "cover.jpg" in a project folder, 
+  # it will automatically become the background/thumbnail for that post.
+  autoCover = true
+
+  # Show reading time for technical write-ups
+  readingTime = true
+
+[languages]
+  [languages.en]
+    title = "EE_Portfolio_>$"
+    subtitle = "Hardware Design, Embedded Systems & Lab Notes"
+    keywords = "electrical engineering, PCB design, firmware, altium, hardware"
+    copyright = "© 2026 Your Name"
+    
+    # This displays a custom message at the bottom of your menu
+    menuMore = "Scroll down for files"
+
+    # --- TOP NAVIGATION MENU ---
+    [[languages.en.menu.main]]
+      name = "Projects"
+      url = "/projects/"
+      weight = 10
+
+    [[languages.en.menu.main]]
+      name = "About & Skills"
+      url = "/about/"
+      weight = 20
