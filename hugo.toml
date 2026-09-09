@@ -13,7 +13,7 @@ pagination.pagerSize = 5
 
 [languages]
   [languages.en]
-    title = "EE_Portfolio_>$"
+    title = "egoncha"
     subtitle = "Hardware Design, Embedded Systems & Lab Notes"
     keywords = "electrical engineering, PCB design, firmware, altium, hardware"
     copyright = "© 2026 Emilio Gonzalez Chavez"

@@ -1,6 +1,7 @@
 ---
 title: "Classes"
 date: 2026-08-11
+draft: false 
 ---
 # Classes
 This includes a list of the classes that I have completed so far while at MIT and the classes that I plan on taking this upcoming Fall, however, these are subject to chage . 6.2060 has been by far my favorite class at MIT. 

@@ -9,7 +9,7 @@ I am a Junior studying Electrical Engineering at MIT. I am generally interested 
 
 I am part of the Electromechanical Systems Group and conduct research under Professor Leeb. I also serve as an Undergraduate Teaching Assistant for 6.1910 [6.004], MIT's Introductory Computer Architecture Class. 
 
-If you are interested in seeing my works please look at the projects tabs of this website. I love talking about my work so if you have any question or would like to chat please reach out!
+If you are interested in seeing my works please look at the projects tabs of this website. I love talking about my projects so if you have any question or would like to chat please reach out!
 
 ---
 
